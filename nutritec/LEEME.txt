@@ -1,0 +1,10 @@
+NUTRITEC - Sistema de control de inventario (multiparadigma)
+
+1. Instalar Python 3.12 (python.org) y, para el motor logico, SWI-Prolog (swi-prolog.org).
+   Marcar "Add to PATH" al instalar ambos.
+2. Abrir esta carpeta en VS Code (Archivo > Abrir carpeta).
+3. Terminal de VS Code (Ctrl+Ñ):  pip install -r requirements.txt
+4. Ejecutar:  python main.py   (en Windows tambien: py main.py)
+5. En el menu elegir 5 para el reporte completo. Los resultados salen en output/.
+Si no hay SWI-Prolog, el sistema usa las mismas reglas en Python y lo avisa
+("Motor usado: Python (respaldo)").

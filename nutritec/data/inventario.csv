@@ -1,0 +1,16 @@
+codigo,nombre,categoria,stock_actual,stock_minimo,merma_mensual,salidas_mes,costo_unitario,dias_vencimiento,proveedor_id
+NUT-001,Pollo Inicio 50kg,Aves,120,60,3,95,112.50,45,PRV-01
+NUT-002,Pollo Crecimiento 50kg,Aves,20,50,4,110,108.00,30,PRV-01
+NUT-003,Pollo Acabado 50kg,Aves,85,50,2,78,105.00,40,PRV-02
+NUT-004,Gallina Ponedora 50kg,Aves,65,40,1,52,115.00,35,PRV-01
+NUT-005,Cerdo Inicio 40kg,Porcinos,38,40,2,45,98.50,28,PRV-03
+NUT-006,Cerdo Engorde 40kg,Porcinos,70,45,2,60,94.00,12,PRV-03
+NUT-007,Ganado Lechero 50kg,Vacunos,90,50,10,55,102.00,50,PRV-04
+NUT-008,Ganado Engorde 50kg,Vacunos,18,40,3,48,99.00,25,PRV-04
+NUT-009,Maiz Amarillo Molido 50kg,Insumos,150,80,5,130,72.00,60,PRV-05
+NUT-010,Torta de Soya 50kg,Insumos,30,35,1,68,128.00,22,PRV-05
+NUT-011,Afrecho de Trigo 40kg,Insumos,55,30,2,42,58.00,9,PRV-06
+NUT-012,Premezcla Vitaminica 25kg,Suplementos,10,25,2,28,165.00,18,PRV-07
+NUT-013,Nucleo Mineral Avicola 25kg,Suplementos,42,20,1,30,148.00,75,PRV-07
+NUT-014,Lisina Feed Grade 25kg,Suplementos,24,20,0,19,210.00,90,PRV-08
+NUT-034,PAPITA,Suplementos,140,5,20,120,34.0,27,PRV-01

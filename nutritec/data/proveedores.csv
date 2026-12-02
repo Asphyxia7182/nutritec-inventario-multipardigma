@@ -1,0 +1,9 @@
+proveedor_id,razon_social,categoria_suministro,tiempo_entrega_dias,calificacion,activo,pedido_minimo
+PRV-01,AgroInsumos Lima SAC,Aves,2,4.8,True,30
+PRV-02,Distribuidora Avicola Sur EIRL,Aves,7,3.6,True,40
+PRV-03,NutriPorc Peru SAC,Porcinos,3,4.5,True,25
+PRV-04,Ganadera Centro SA,Vacunos,4,4.2,True,20
+PRV-05,Granos del Norte SAC,Insumos,2,4.7,True,50
+PRV-06,Molinos Huachipa EIRL,Insumos,5,3.4,False,30
+PRV-07,BioMix Suplementos SAC,Suplementos,3,4.9,True,15
+PRV-08,Quimica Pecuaria SAC,Suplementos,6,4.1,True,20

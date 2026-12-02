@@ -1,0 +1,13 @@
+codigo_producto,nombre_producto,tipo_alerta,prioridad,detalle,proveedor_sugerido,cantidad_sugerida
+NUT-002,Pollo Crecimiento 50kg,REPOSICION_URGENTE,ALTA,Stock neto (16) debajo del 50% del minimo (50),AgroInsumos Lima SAC (2d),59
+NUT-002,Pollo Crecimiento 50kg,MERMA_EXCESIVA,MEDIA,Merma mensual de 20.0% supera el umbral permitido del 8%,Auditoria de almacenamiento,0
+NUT-005,Cerdo Inicio 40kg,REPOSICION_PREVENTIVA,MEDIA,Stock neto (36) en zona de reorden (minimo 40),NutriPorc Peru SAC (3d),25
+NUT-006,Cerdo Engorde 40kg,RIESGO_VENCIMIENTO,ALTA,Lote vence en 12 dias con 68 unidades en stock,Aplicar despacho FEFO,0
+NUT-007,Ganado Lechero 50kg,MERMA_EXCESIVA,MEDIA,Merma mensual de 11.11% supera el umbral permitido del 8%,Auditoria de almacenamiento,0
+NUT-008,Ganado Engorde 50kg,REPOSICION_URGENTE,ALTA,Stock neto (15) debajo del 50% del minimo (40),Ganadera Centro SA (4d),45
+NUT-008,Ganado Engorde 50kg,MERMA_EXCESIVA,MEDIA,Merma mensual de 16.67% supera el umbral permitido del 8%,Auditoria de almacenamiento,0
+NUT-010,Torta de Soya 50kg,REPOSICION_PREVENTIVA,MEDIA,Stock neto (29) en zona de reorden (minimo 35),Granos del Norte SAC (2d),50
+NUT-011,Afrecho de Trigo 40kg,RIESGO_VENCIMIENTO,ALTA,Lote vence en 9 dias con 53 unidades en stock,Aplicar despacho FEFO,0
+NUT-012,Premezcla Vitaminica 25kg,REPOSICION_URGENTE,ALTA,Stock neto (8) debajo del 50% del minimo (25),BioMix Suplementos SAC (3d),29
+NUT-012,Premezcla Vitaminica 25kg,MERMA_EXCESIVA,MEDIA,Merma mensual de 20.0% supera el umbral permitido del 8%,Auditoria de almacenamiento,0
+NUT-034,PAPITA,MERMA_EXCESIVA,MEDIA,Merma mensual de 14.29% supera el umbral permitido del 8%,Auditoria de almacenamiento,0
